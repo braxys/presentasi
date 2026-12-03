@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progres Minggu 14 — Analisis Bisnis &amp; Masalah SI PT GGP (KRD-G05)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="deck-viewport">
+    <main class="deck-stage" id="deckStage" aria-label="Presentasi Progres Minggu 14">
+
+      <!-- ==================== SLIDE 01: COVER (EDITORIAL FULL-BLEED SPLIT) ==================== -->
+      <section class="slide slide--cover is-active" data-slide="1" data-kicker="Cover" data-title="Analisis Bisnis &amp; Identifikasi Masalah SI PT GGP">
+        <div class="cover-left">
+          <svg class="cover-deco" viewBox="0 0 730 720" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="620" cy="110" r="240" stroke="#E5A93B" stroke-opacity="0.1" stroke-width="1.5"/>
+            <circle cx="620" cy="110" r="170" stroke="#E5A93B" stroke-opacity="0.08" stroke-width="1"/>
+            <path d="M-40 620 C 140 500, 320 560, 480 740" stroke="#FAF6EE" stroke-opacity="0.07" stroke-width="1.5"/>
+            <path d="M-40 675 C 150 565, 310 615, 430 740" stroke="#E5A93B" stroke-opacity="0.1" stroke-width="1.5"/>
+          </svg>
+
+          <span class="cover-kicker">TUGAS BESAR IF3152 SISTEM INFORMASI &bull; MINGGU KE-14</span>
+
+          <div class="cover-hero">
+            <h1 class="cover-title">Analisis Bisnis &amp; Identifikasi Masalah Sistem Informasi pada PT Great Giant Pineapple</h1>
+            <p class="cover-subtitle">Fokus Modul <em>Operations</em> &mdash; Sub-modul <em>Inventory</em> &amp; <em>Purchase</em></p>
+          </div>
+
+          <div class="cover-left-foot">
+            <span>IF3152 Sistem Informasi &bull; PT GGP</span>
+            <span class="cover-doc-pill">TOR/KRD-G05 &bull; SI-01 &bull; SI-02</span>
+          </div>
+        </div>
+
+        <div class="cover-right">
+          <div class="cover-right-top">
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo Institut Teknologi Sumatera (ITERA)" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Program Studi Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+
+          <div class="cover-team-wrap">
+            <div class="cover-group-heading">
+              <span class="cover-group-label">Kelompok KRD-G05</span>
+              <p class="cover-group-org">Program Studi Teknik Informatika<br>Institut Teknologi Sumatera (ITERA), 2026</p>
+            </div>
+
+            <div class="roster-list">
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">01</span>
+                  <span class="roster-name">Adit Saputra</span>
+                </div>
+                <span class="roster-nim">124140078</span>
+              </div>
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">02</span>
+                  <span class="roster-name">Maulana Muhammad Rizki</span>
+                </div>
+                <span class="roster-nim">124140008</span>
+              </div>
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">03</span>
+                  <span class="roster-name">Ribka Deuina Manik</span>
+                </div>
+                <span class="roster-nim">124140014</span>
+              </div>
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">04</span>
+                  <span class="roster-name">Amelinda Simanjuntak</span>
+                </div>
+                <span class="roster-nim">124140038</span>
+              </div>
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">05</span>
+                  <span class="roster-name">Mohamad Rifky Putra</span>
+                </div>
+                <span class="roster-nim">124140074</span>
+              </div>
+              <div class="roster-row">
+                <div class="roster-name-wrap">
+                  <span class="roster-idx">06</span>
+                  <span class="roster-name">Bagas Hari Muthi</span>
+                </div>
+                <span class="roster-nim">124140128</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cover-right-foot">
+            <span class="footer-right">01 / 12</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SLIDE 02: RUANG LINGKUP MINGGU 14 ==================== -->
+      <section class="slide" data-slide="2" data-kicker="Agenda &amp; Batasan" data-title="Ruang Lingkup Progres Minggu 14">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">AGENDA &amp; BATASAN STUDI</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Progres Minggu 14 Mencakup Akuisisi Informasi, Analisis Porter, dan Pemetaan Masalah Fishbone</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="agenda-editorial">
+            <article class="agenda-col">
+              <span class="agenda-big-num">01</span>
+              <span class="agenda-meta">Poin 1 &bull; Dokumen 01</span>
+              <h3>Profil Perusahaan</h3>
+              <p>Identitas, alamat, struktur organisasi manufaktur, dan deskripsi bisnis PT GGP berdasarkan wawancara &amp; TOR.</p>
+            </article>
+            <article class="agenda-col">
+              <span class="agenda-big-num">02</span>
+              <span class="agenda-meta">Poin 2 &bull; Dokumen 02</span>
+              <h3>Kerangka Kerja Porter</h3>
+              <p>Pemetaan <em>Value Chain</em>, <em>Five Forces Model</em>, dan <em>Generic Strategies</em> untuk membaca posisi kompetitif.</p>
+            </article>
+            <article class="agenda-col">
+              <span class="agenda-big-num">03</span>
+              <span class="agenda-meta">Poin 3 &bull; Dokumen 02</span>
+              <h3>Masalah &amp; Fishbone</h3>
+              <p>Analisis 5 masalah (<span class="code-badge">M-01</span> s.d. <span class="code-badge">M-05</span>) pada modul <em>Operations</em> (<em>Inventory</em> &amp; <em>Purchase</em>).</p>
+            </article>
+          </div>
+
+          <div class="scope-ribbon">
+            <div class="scope-item">
+              <span class="scope-label">Fokus Studi</span>
+              <p>Divisi <em>Factory</em> (Manufaktur) &mdash; pengadaan bahan dan pengendalian persediaan.</p>
+            </div>
+            <div class="scope-divider" aria-hidden="true"></div>
+            <div class="scope-item">
+              <span class="scope-label">Minggu 15 (Berikutnya)</span>
+              <p>Pemodelan BPMN Camunda (<span class="code-badge">PB-01</span> s.d. <span class="code-badge">PB-03</span>) serta Analisis Kebutuhan &amp; Usulan Solusi Odoo.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">02 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 03: POIN 1 PROFIL PERUSAHAAN ==================== -->
+      <section class="slide" data-slide="3" data-kicker="Poin 1 &bull; Dokumen 01" data-title="Profil PT Great Giant Pineapple">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 1 &bull; DOKUMEN 01 (AKUISISI INFORMASI)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">PT Great Giant Pineapple: Produsen Nanas Kaleng Terbesar di Dunia Berbasis di Lampung</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="profile-editorial">
+            <div class="kpi-pillar">
+              <svg class="cover-deco" viewBox="0 0 520 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="460" cy="40" r="150" stroke="#E5A93B" stroke-opacity="0.12" stroke-width="1.5"/>
+                <circle cx="60" cy="420" r="130" stroke="#FAF6EE" stroke-opacity="0.06" stroke-width="1.5"/>
+              </svg>
+              <div class="kpi-cell">
+                <div class="kpi-num">2.000&ndash;2.500<br>ton/hari</div>
+                <div class="kpi-desc">Kapasitas pengolahan nanas menjadi nanas kaleng (#1 di dunia)</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-num kpi-num--ivory">~34.000 ha</div>
+                <div class="kpi-desc">Luas lahan perkebunan terintegrasi</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-num kpi-num--ivory">&gt; 60 Negara</div>
+                <div class="kpi-desc">Jangkauan ekspor global</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-num">&gt; 25.000</div>
+                <div class="kpi-desc">Total karyawan (berdiri sejak 1973)</div>
+              </div>
+            </div>
+
+            <div class="fact-sheet">
+              <div class="fact-rows">
+                <div class="fact-row">
+                  <span class="fact-key">Nama</span>
+                  <div class="fact-val"><strong>PT Great Giant Pineapple (GGP)</strong>, bagian dari <strong>Great Giant Foods (GGF)</strong></div>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Alamat</span>
+                  <div class="fact-val">Jl. Raya Arah Menggala Km 77, Terbanggi Besar, Kab. Lampung Tengah, Lampung 34163 &bull; Telp: <span class="mono">(0725) 7573001</span></div>
+                </div>
+                <div class="fact-row">
+                  <span class="fact-key">Sertifikasi</span>
+                  <div class="fact-val">BRCGS Food Safety (Grade A+), IFS Food, ISO 9001, 22000, 14001, 50001, 45001, SA 8000, SEDEX</div>
+                </div>
+              </div>
+
+              <div class="fact-great-band">
+                <span class="fact-great-label">Nilai GREAT</span>
+                <div class="fact-great-pills">
+                  <span class="great-chip">Governance</span>
+                  <span class="great-chip">Reliability</span>
+                  <span class="great-chip">Excellence</span>
+                  <span class="great-chip">Agile</span>
+                  <span class="great-chip">Teamwork</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">03 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 04: POIN 1 DESKRIPSI BISNIS & SI ==================== -->
+      <section class="slide" data-slide="4" data-kicker="Poin 1 &bull; Dokumen 01" data-title="Model Bisnis &amp; Sistem Informasi Eksisting">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 1 &bull; DOKUMEN 01 (MODEL BISNIS &amp; TEKNOLOGI)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Model Bisnis B2B Make-to-Stock dengan Dukungan SAP dan Microsoft 365</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="biz-editorial">
+            <div class="biz-left">
+              <div class="biz-section">
+                <span class="section-eyebrow">Segmen Pelanggan (B2B)</span>
+                <h3>Ratusan Mitra Global (60% Amerika &amp; Eropa)</h3>
+                <p>Melayani <em>brand owner</em>, ritel, dan segmen Asia &amp; Timur Tengah dengan kepatuhan mutu tinggi.</p>
+                <div class="tag-cloud">
+                  <span class="soft-pill">Del Monte</span>
+                  <span class="soft-pill">Dole</span>
+                  <span class="soft-pill">Carrefour</span>
+                  <span class="soft-pill">Tesco</span>
+                  <span class="soft-pill">REWE</span>
+                  <span class="soft-pill">Cargill</span>
+                  <span class="soft-pill">Sysco</span>
+                </div>
+              </div>
+
+              <div class="biz-section">
+                <span class="section-eyebrow">Strategi Operasi</span>
+                <h3>Make-to-Stock Tanpa Bahan Pengawet</h3>
+                <p>Nanas matang harus segera diolah; rantai terintegrasi dari kebun sendiri hingga pengiriman kontainer ekspor.</p>
+              </div>
+
+              <div class="biz-section">
+                <span class="section-eyebrow">Portofolio Produk</span>
+                <div class="tag-cloud">
+                  <span class="soft-pill soft-pill--warm">Nanas Kaleng (Utama)</span>
+                  <span class="soft-pill">Konsentrat Jus (JC/PJC)</span>
+                  <span class="soft-pill">Sunpride RTD</span>
+                  <span class="soft-pill">Pineapple Filling &amp; Selai</span>
+                  <span class="soft-pill">Tropical Fruit Salad (TFS)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="biz-right">
+              <div>
+                <span class="section-eyebrow">Tiga Proses Bisnis Inti</span>
+                <div class="pb-pipeline" style="margin-top: 8px;">
+                  <div class="pb-node">
+                    <div class="pb-node-top">
+                      <span class="pb-node-code">PB-01</span>
+                      <span class="pb-node-arrow">&rarr;</span>
+                    </div>
+                    <div class="pb-node-text">Perencanaan Produksi &amp; Persediaan</div>
+                  </div>
+                  <div class="pb-node">
+                    <div class="pb-node-top">
+                      <span class="pb-node-code">PB-02</span>
+                      <span class="pb-node-arrow">&rarr;</span>
+                    </div>
+                    <div class="pb-node-text">Pengadaan Barang &amp; Bahan Baku</div>
+                  </div>
+                  <div class="pb-node">
+                    <div class="pb-node-top">
+                      <span class="pb-node-code">PB-03</span>
+                      <span class="pb-node-arrow">&#10003;</span>
+                    </div>
+                    <div class="pb-node-text">Produksi s.d. Penjualan / Ekspor</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <span class="section-eyebrow">Ekosistem Sistem Informasi Saat Ini</span>
+                <div class="tech-rows" style="margin-top: 8px;">
+                  <div class="tech-row">
+                    <span class="tech-name">SAP (ERP)</span>
+                    <span class="tech-desc">Pencatatan barang, stok, PR/PO, produksi, dan ekspor (sedang migrasi ke <strong>SAP S/4HANA</strong> cloud).</span>
+                  </div>
+                  <div class="tech-row">
+                    <span class="tech-name">Microsoft 365 &amp; BI</span>
+                    <span class="tech-desc">Olah data Excel, Planner, dan dasbor manajemen Power BI.</span>
+                  </div>
+                  <div class="tech-row">
+                    <span class="tech-name">Perangkat Lapangan</span>
+                    <span class="tech-desc">Tablet input QC pabrik (per &plusmn;1 jam) dan drone pemantau kebun.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">04 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 05: POIN 1 STRUKTUR ORGANISASI ==================== -->
+      <section class="slide" data-slide="5" data-kicker="Poin 1 &bull; Dokumen 01" data-title="Struktur Organisasi Divisi Manufaktur">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 1 &bull; DOKUMEN 01 (STRUKTUR ORGANISASI)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Dua Divisi Utama dengan Alur Komando Terstruktur di Divisi Manufaktur</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="org-layout">
+            <div class="diagram-stage">
+              <svg viewBox="0 0 700 465" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Hierarki Struktur Organisasi PT GGP Divisi Manufaktur">
+                <!-- Level 1 -->
+                <rect x="200" y="10" width="300" height="38" rx="19" fill="#FAF6EE" stroke="#1B4D2E" stroke-width="1.5"/>
+                <text x="350" y="34" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#161E19">PT Great Giant Pineapple (GGP)</text>
+
+                <!-- Connectors L1 -> L2 -->
+                <line x1="350" y1="48" x2="350" y2="60" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="195" y1="60" x2="505" y2="60" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="195" y1="60" x2="195" y2="72" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="505" y1="60" x2="505" y2="72" stroke="#4B574F" stroke-width="1.5"/>
+
+                <!-- Level 2 -->
+                <rect x="40" y="72" width="310" height="48" rx="12" fill="#113220"/>
+                <text x="195" y="92" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#FAF6EE">Divisi Factory (Manufaktur)</text>
+                <text x="195" y="109" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#E5A93B">Fokus Studi</text>
+
+                <rect x="380" y="72" width="250" height="48" rx="12" fill="#EAEFE7"/>
+                <text x="505" y="92" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600" fill="#4B574F">Divisi Plantation</text>
+                <text x="505" y="109" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#4B574F">Pembibitan s.d. Panen</text>
+
+                <!-- Connector L2 -> L3 -->
+                <line x1="195" y1="120" x2="195" y2="140" stroke="#4B574F" stroke-width="1.5"/>
+
+                <!-- Level 3: Top Level -->
+                <rect x="85" y="140" width="220" height="42" rx="10" fill="#EAEFE7" stroke="#1B4D2E" stroke-width="1.5"/>
+                <text x="195" y="159" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#113220">Direktur Manufaktur</text>
+                <text x="195" y="174" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B574F">Top Level</text>
+
+                <!-- Connectors L3 -> L4 -->
+                <line x1="195" y1="182" x2="195" y2="196" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="82" y1="196" x2="618" y2="196" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="82" y1="196" x2="82" y2="208" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="216" y1="196" x2="216" y2="208" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="350" y1="196" x2="350" y2="208" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="484" y1="196" x2="484" y2="208" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="618" y1="196" x2="618" y2="208" stroke="#4B574F" stroke-width="1.5"/>
+
+                <!-- Level 4: 5 Managers -->
+                <rect x="20" y="208" width="124" height="50" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="82" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">Manager</text>
+                <text x="82" y="246" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#4B574F">Cannery</text>
+
+                <rect x="154" y="208" width="124" height="50" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="216" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">Manager</text>
+                <text x="216" y="246" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#4B574F">Labelling &amp; Pkg</text>
+
+                <rect x="288" y="208" width="124" height="50" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="350" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">Manager</text>
+                <text x="350" y="246" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#4B574F">Can Making</text>
+
+                <rect x="422" y="208" width="124" height="50" rx="10" fill="#F7ECDA" stroke="#C2831D" stroke-width="1.8"/>
+                <text x="484" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#7A4B04">Manager</text>
+                <text x="484" y="246" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#7A4B04">QC</text>
+
+                <rect x="556" y="208" width="124" height="50" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="618" y="230" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">Manager</text>
+                <text x="618" y="246" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#4B574F">KOGEN</text>
+
+                <!-- Connectors L4 -> L5 -->
+                <line x1="484" y1="258" x2="484" y2="274" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="93" y1="274" x2="607" y2="274" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="93" y1="274" x2="93" y2="286" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="264" y1="274" x2="264" y2="286" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="435" y1="274" x2="435" y2="286" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="607" y1="274" x2="607" y2="286" stroke="#4B574F" stroke-width="1.5"/>
+
+                <!-- Level 5: Kabag / Subdep -->
+                <rect x="20" y="286" width="146" height="46" rx="10" fill="#F7ECDA" stroke="#C2831D" stroke-width="1.8"/>
+                <text x="93" y="305" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">QC Processing</text>
+                <text x="93" y="321" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#8F5B09">Kabag / Narasumber</text>
+
+                <rect x="191" y="286" width="146" height="46" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="264" y="305" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">QC System</text>
+                <text x="264" y="321" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B574F">Kabag / Subdep</text>
+
+                <rect x="362" y="286" width="146" height="46" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="435" y="305" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#161E19">IPAL</text>
+                <text x="435" y="321" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#4B574F">Kabag / Subdep</text>
+
+                <rect x="533" y="286" width="147" height="46" rx="10" fill="#FAF6EE" stroke="#D2D8CF" stroke-width="1.2"/>
+                <text x="607" y="305" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#161E19">QC Labelling &amp;</text>
+                <text x="607" y="321" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#161E19">Packaging</text>
+
+                <!-- Connectors L5 -> L6 -->
+                <line x1="93" y1="332" x2="93" y2="348" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="93" y1="348" x2="607" y2="348" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="93" y1="348" x2="93" y2="362" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="264" y1="348" x2="264" y2="362" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="435" y1="348" x2="435" y2="362" stroke="#4B574F" stroke-width="1.5"/>
+                <line x1="607" y1="348" x2="607" y2="362" stroke="#4B574F" stroke-width="1.5"/>
+
+                <!-- Level 6: Staff / Kasi -->
+                <rect x="20" y="362" width="146" height="42" rx="10" fill="#EAEFE7"/>
+                <text x="93" y="388" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" fill="#161E19">Staff JC / PJC</text>
+
+                <rect x="191" y="362" width="146" height="42" rx="10" fill="#EAEFE7"/>
+                <text x="264" y="388" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" fill="#161E19">QC Raw Material</text>
+
+                <rect x="362" y="362" width="146" height="42" rx="10" fill="#EAEFE7"/>
+                <text x="435" y="388" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" fill="#161E19">QC In Plant</text>
+
+                <rect x="533" y="362" width="147" height="42" rx="10" fill="#EAEFE7"/>
+                <text x="607" y="388" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" fill="#161E19">QC Cook Room</text>
+
+                <!-- Level Caption Bar -->
+                <rect x="20" y="422" width="660" height="32" rx="16" fill="#FAF6EE"/>
+                <text x="350" y="442" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#4B574F">L3: Top Level  |  L4: 5 Manager (Middle Level)  |  L5: Kabag / Subdep  |  L6: Staff / Kasi (Low Level)</text>
+              </svg>
+            </div>
+
+            <div class="unit-rail">
+              <div class="unit-rail-head">
+                <span class="section-eyebrow">Koordinasi Lintas Fungsi</span>
+                <h3>Unit Pendukung Inventory &amp; Purchase</h3>
+              </div>
+              <div class="unit-list">
+                <div class="unit-row">
+                  <span class="unit-badge">01</span>
+                  <div class="unit-info">
+                    <h4>Tim PPIC</h4>
+                    <p>Susun rencana produksi &amp; ajukan Purchase Requisition (PR).</p>
+                  </div>
+                </div>
+                <div class="unit-row">
+                  <span class="unit-badge">02</span>
+                  <div class="unit-info">
+                    <h4>Tim Forecasting (Pengadaan)</h4>
+                    <p>Proses PR ke PO &amp; pilih minimal 2 supplier.</p>
+                  </div>
+                </div>
+                <div class="unit-row">
+                  <span class="unit-badge">03</span>
+                  <div class="unit-info">
+                    <h4>Tim Gudang &amp; QC Incoming</h4>
+                    <p>Terima barang, periksa mutu awal, dan catat stok.</p>
+                  </div>
+                </div>
+                <div class="unit-row">
+                  <span class="unit-badge">04</span>
+                  <div class="unit-info">
+                    <h4>Tim Accounting, QA &amp; IT</h4>
+                    <p>Stok opname, audit sertifikasi, pengelolaan data &amp; dasbor.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">05 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 06: POIN 2 PORTER VALUE CHAIN ==================== -->
+      <section class="slide" data-slide="6" data-kicker="Poin 2 &bull; Value Chain" data-title="Porter's Value Chain PT GGP">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 2 &bull; DOKUMEN 02 (KERANGKA KERJA PORTER 1/3)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Value Chain Menunjukkan Titik Kritis Pengendalian pada Inbound, Operations, dan Procurement</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="diagram-canvas">
+            <svg viewBox="0 0 1160 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Porter Value Chain PT GGP">
+              <!-- Outer Support Frame -->
+              <rect x="16" y="14" width="978" height="214" rx="14" fill="#FAF6EE"/>
+              <text x="34" y="38" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#1B4D2E">SUPPORT ACTIVITIES (AKTIVITAS PENDUKUNG)</text>
+
+              <!-- Support Row 1 -->
+              <rect x="30" y="48" width="950" height="40" rx="8" fill="#EAEFE7"/>
+              <text x="48" y="73" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">Firm Infrastructure:</text>
+              <text x="206" y="73" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Manajemen, Accounting, QA &amp; sertifikasi internasional, KOGEN (PLTU batu bara), IPAL</text>
+
+              <!-- Support Row 2 -->
+              <rect x="30" y="94" width="950" height="38" rx="8" fill="#FFFFFF"/>
+              <text x="48" y="118" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">HRM:</text>
+              <text x="206" y="118" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pengelolaan &amp; pelatihan SDM pabrik dan kebun (&gt; 25.000 karyawan)</text>
+
+              <!-- Support Row 3 -->
+              <rect x="30" y="138" width="950" height="38" rx="8" fill="#EAEFE7"/>
+              <text x="48" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">Technology Dev.:</text>
+              <text x="206" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">SAP (migrasi ke S/4HANA), Microsoft 365, Power BI, tablet QC pabrik, drone kebun</text>
+
+              <!-- Support Row 4: Procurement (Highlight Purchase) -->
+              <rect x="30" y="182" width="950" height="40" rx="8" fill="#F9E8E5" stroke="#A63A2B" stroke-width="1.8"/>
+              <text x="48" y="207" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#A63A2B">Procurement:</text>
+              <text x="206" y="207" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pembuatan PR/PO, pilih min. 2 supplier, impor tinplate (lead time &plusmn;3 bln) &amp; bahan lain</text>
+              <rect x="786" y="191" width="180" height="22" rx="11" fill="#A63A2B"/>
+              <text x="876" y="206" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="500" fill="#FFFFFF">TITIK MASALAH PURCHASE</text>
+
+              <!-- Primary Activities Header -->
+              <text x="22" y="252" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#1B4D2E">PRIMARY ACTIVITIES (AKTIVITAS UTAMA)</text>
+
+              <!-- 1. Inbound Logistics -->
+              <rect x="16" y="264" width="190" height="122" rx="12" fill="#F9E8E5" stroke="#A63A2B" stroke-width="1.8"/>
+              <text x="111" y="287" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#A63A2B">1. Inbound Logistics</text>
+              <rect x="28" y="294" width="166" height="20" rx="10" fill="#A63A2B"/>
+              <text x="111" y="308" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="500" fill="#FFFFFF">TITIK MASALAH INVENTORY</text>
+              <text x="111" y="330" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Terima nanas kebun &amp;</text>
+              <text x="111" y="347" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">bahan (tinplate, foil, gula),</text>
+              <text x="111" y="364" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">QC incoming, gudang</text>
+
+              <!-- 2. Operations -->
+              <rect x="213" y="264" width="190" height="122" rx="12" fill="#EAEFE7"/>
+              <text x="308" y="290" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">2. Operations</text>
+              <text x="308" y="317" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Olah nanas kaleng &amp; jus,</text>
+              <text x="308" y="335" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Can Making internal,</text>
+              <text x="308" y="353" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">labelling &amp; packaging,</text>
+              <text x="308" y="371" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">QC berlapis</text>
+
+              <!-- 3. Outbound Logistics -->
+              <rect x="410" y="264" width="190" height="122" rx="12" fill="#FAF6EE"/>
+              <text x="505" y="290" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">3. Outbound Logistics</text>
+              <text x="505" y="324" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Simpan barang jadi &amp;</text>
+              <text x="505" y="342" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">kirim kontainer ekspor</text>
+              <text x="505" y="360" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">ke &gt; 60 negara</text>
+
+              <!-- 4. Marketing & Sales -->
+              <rect x="607" y="264" width="190" height="122" rx="12" fill="#FAF6EE"/>
+              <text x="702" y="290" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">4. Marketing &amp; Sales</text>
+              <text x="702" y="324" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Penjualan B2B ke pemilik</text>
+              <text x="702" y="342" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">merek, ritel, serta</text>
+              <text x="702" y="360" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">semi-finished goods</text>
+
+              <!-- 5. Services -->
+              <rect x="804" y="264" width="190" height="122" rx="12" fill="#FAF6EE"/>
+              <text x="899" y="290" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700" fill="#113220">5. Services</text>
+              <text x="899" y="324" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">Menjaga mutu/sertifikasi,</text>
+              <text x="899" y="342" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">melayani audit customer,</text>
+              <text x="899" y="360" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#161E19">menangani keluhan</text>
+
+              <!-- Margin Chevron -->
+              <polygon points="1008,14 1094,14 1146,200 1094,386 1008,386 1054,200" fill="#113220"/>
+              <text x="1086" y="196" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="700" fill="#E5A93B" transform="rotate(-90 1086 196)">MARGIN B2B</text>
+            </svg>
+          </div>
+
+          <div class="insight-strip">
+            <div class="legend-group">
+              <span class="legend-dot"><span class="swatch swatch--clay"></span> Fokus Masalah Studi: Procurement (Purchase) &amp; Inbound Logistics (Inventory)</span>
+              <span class="legend-dot"><span class="swatch swatch--forest"></span> Rantai Terintegrasi Kebun &ndash; Pabrik &ndash; Ekspor</span>
+            </div>
+            <span class="strip-note">Kerangka Porter 1/3</span>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">06 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 07: POIN 2 PORTER FIVE FORCES ==================== -->
+      <section class="slide" data-slide="7" data-kicker="Poin 2 &bull; Five Forces" data-title="Porter's Five Forces Model PT GGP">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 2 &bull; DOKUMEN 02 (KERANGKA KERJA PORTER 2/3)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Persaingan Industri dan Daya Tawar Pembeli Menjadi Tekanan Tertinggi bagi GGP</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="diagram-canvas">
+            <svg viewBox="0 0 1160 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Porter Five Forces Model PT GGP">
+              <defs>
+                <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 9 5 L 0 9 z" fill="#1B4D2E"/>
+                </marker>
+              </defs>
+
+              <!-- Connector Lines -->
+              <line x1="580" y1="130" x2="580" y2="176" stroke="#1B4D2E" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+              <line x1="580" y1="340" x2="580" y2="294" stroke="#1B4D2E" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+              <line x1="364" y1="235" x2="416" y2="235" stroke="#1B4D2E" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+              <line x1="796" y1="235" x2="744" y2="235" stroke="#1B4D2E" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+              <!-- Top: Ancaman Pendatang Baru -->
+              <rect x="360" y="10" width="440" height="120" rx="14" fill="#EAEFE7"/>
+              <text x="380" y="38" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#113220">Ancaman Pendatang Baru</text>
+              <rect x="652" y="20" width="132" height="24" rx="12" fill="#FFFFFF"/>
+              <text x="718" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="500" fill="#1B4D2E">RENDAH&ndash;SEDANG</text>
+              <text x="380" y="68" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Membutuhkan modal besar, lahan perkebunan luas,</text>
+              <text x="380" y="88" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">dan sertifikasi global ketat, meski Kenya &amp; Vietnam</text>
+              <text x="380" y="108" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">mulai masuk pasar ekspor.</text>
+
+              <!-- Center: Persaingan Antar Pesaing -->
+              <rect x="420" y="176" width="320" height="118" rx="14" fill="#113220"/>
+              <text x="440" y="204" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#FAF6EE">Persaingan Antar Pesaing</text>
+              <rect x="654" y="186" width="70" height="24" rx="12" fill="#A63A2B"/>
+              <text x="689" y="202" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FFFFFF">TINGGI</text>
+              <text x="440" y="232" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#FAF6EE">Banyak eksportir kuat (Thailand, Filipina/</text>
+              <text x="440" y="250" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#FAF6EE">Del Monte &amp; Dole, Kenya, Vietnam);</text>
+              <text x="440" y="268" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#E5A93B">tarif bea masuk UE Indonesia lebih tinggi.</text>
+
+              <!-- Left: Daya Tawar Pemasok -->
+              <rect x="20" y="160" width="344" height="150" rx="14" fill="#F7ECDA"/>
+              <text x="40" y="190" font-family="Plus Jakarta Sans, sans-serif" font-size="14.5" font-weight="700" fill="#161E19">Daya Tawar Pemasok</text>
+              <rect x="270" y="172" width="76" height="24" rx="12" fill="#C2831D"/>
+              <text x="308" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FFFFFF">SEDANG</text>
+              <text x="40" y="220" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Nanas berasal dari kebun sendiri,</text>
+              <text x="40" y="240" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">tetapi bahan kemasan <tspan font-weight="700">tinplate impor</tspan></text>
+              <text x="40" y="260" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">memiliki <tspan font-style="italic">lead time</tspan> &plusmn;3 bulan dan</text>
+              <text x="40" y="280" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">bergantung pada pemasok tertentu.</text>
+
+              <!-- Right: Daya Tawar Pembeli -->
+              <rect x="796" y="160" width="344" height="150" rx="14" fill="#F9E8E5"/>
+              <text x="816" y="190" font-family="Plus Jakarta Sans, sans-serif" font-size="14.5" font-weight="700" fill="#A63A2B">Daya Tawar Pembeli</text>
+              <rect x="1050" y="172" width="72" height="24" rx="12" fill="#A63A2B"/>
+              <text x="1086" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FFFFFF">TINGGI</text>
+              <text x="816" y="220" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Ratusan pembeli B2B besar menuntut</text>
+              <text x="816" y="240" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">standar mutu, <tspan font-style="italic">private label</tspan>, harga</text>
+              <text x="816" y="260" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">kompetitif, serta sertifikasi GFSI &amp;</text>
+              <text x="816" y="280" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">SEDEX / SMETA.</text>
+
+              <!-- Bottom: Ancaman Produk Pengganti -->
+              <rect x="360" y="340" width="440" height="118" rx="14" fill="#F7ECDA"/>
+              <text x="380" y="368" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">Ancaman Produk Pengganti</text>
+              <rect x="708" y="350" width="76" height="24" rx="12" fill="#C2831D"/>
+              <text x="746" y="366" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FFFFFF">SEDANG</text>
+              <text x="380" y="398" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Nanas segar, buah kaleng jenis lain,</text>
+              <text x="380" y="418" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">serta buah kemasan alternatif (<tspan font-style="italic">cup / pouch</tspan>).</text>
+            </svg>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">07 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 08: POIN 2 PORTER GENERIC STRATEGIES ==================== -->
+      <section class="slide" data-slide="8" data-kicker="Poin 2 &bull; Generic Strategies" data-title="Porter's Generic Strategies PT GGP">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 2 &bull; DOKUMEN 02 (KERANGKA KERJA PORTER 3/3)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">GGP Menggabungkan Cost Leadership dan Diferensiasi pada Cakupan Pasar Luas</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="diagram-canvas">
+            <svg viewBox="0 0 1160 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Matriks 2x2 Porter Generic Strategies PT GGP">
+              <!-- Column Headers -->
+              <text x="372" y="28" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="#1B4D2E">KEUNGGULAN: BIAYA LEBIH RENDAH</text>
+              <text x="886" y="28" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="#1B4D2E">KEUNGGULAN: DIFERENSIASI</text>
+
+              <!-- Row Labels -->
+              <text x="58" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="#113220" transform="rotate(-90 58 138)">PASAR LUAS</text>
+              <text x="58" y="324" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="500" fill="#4B574F" transform="rotate(-90 58 324)">PASAR SEMPIT</text>
+
+              <!-- Quadrant 1 (Top-Left): Cost Leadership (AKTIF) -->
+              <rect x="115" y="46" width="505" height="202" rx="14" fill="#113220"/>
+              <text x="140" y="80" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#FAF6EE">Kepemimpinan Biaya (Cost Leadership)</text>
+              <rect x="524" y="60" width="76" height="24" rx="12" fill="#E5A93B"/>
+              <text x="562" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#113220">AKTIF</text>
+
+              <circle cx="148" cy="116" r="3.5" fill="#E5A93B"/>
+              <text x="162" y="121" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#FAF6EE">Skala produksi masif (<tspan font-weight="700" fill="#E5A93B">2.000&ndash;2.500 ton/hari</tspan>)</text>
+
+              <circle cx="148" cy="150" r="3.5" fill="#E5A93B"/>
+              <text x="162" y="155" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#FAF6EE">Integrasi kebun&ndash;pabrik sendiri (~34.000 ha)</text>
+
+              <circle cx="148" cy="184" r="3.5" fill="#E5A93B"/>
+              <text x="162" y="189" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#FAF6EE">Pabrik pembuat kaleng (<tspan font-style="italic">Can Making</tspan>) internal</text>
+
+              <text x="140" y="220" font-family="JetBrains Mono, monospace" font-size="11.5" fill="rgba(250,246,238,0.75)">Efisiensi biaya satuan untuk pasar ekspor B2B global</text>
+
+              <!-- Quadrant 2 (Top-Right): Differentiation (AKTIF) -->
+              <rect x="634" y="46" width="506" height="202" rx="14" fill="#EAEFE7"/>
+              <text x="658" y="80" font-family="Plus Jakarta Sans, sans-serif" font-size="17" font-weight="700" fill="#113220">Diferensiasi (Differentiation)</text>
+              <rect x="1044" y="60" width="76" height="24" rx="12" fill="#113220"/>
+              <text x="1082" y="76" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#FAF6EE">AKTIF</text>
+
+              <circle cx="666" cy="116" r="3.5" fill="#1B4D2E"/>
+              <text x="680" y="121" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#161E19">Produk alami tanpa bahan pengawet</text>
+
+              <circle cx="666" cy="150" r="3.5" fill="#1B4D2E"/>
+              <text x="680" y="155" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#161E19">Sertifikasi internasional lengkap (BRCGS A+, IFS, SA 8000)</text>
+
+              <circle cx="666" cy="184" r="3.5" fill="#1B4D2E"/>
+              <text x="680" y="189" font-family="Plus Jakarta Sans, sans-serif" font-size="14" fill="#161E19">Kemampuan <tspan font-style="italic">private label</tspan>&#160; untuk merek global</text>
+
+              <text x="658" y="220" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#4B574F">Memenuhi standar ketat Eropa, Amerika, &amp; Asia</text>
+
+              <!-- Center Bridge Pill -->
+              <rect x="524" y="232" width="206" height="28" rx="14" fill="#C2831D"/>
+              <text x="627" y="250" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">KOMBINASI STRATEGI GGP</text>
+
+              <!-- Quadrant 3 (Bottom-Left): Fokus Biaya -->
+              <rect x="115" y="268" width="505" height="106" rx="14" fill="#FAF6EE"/>
+              <text x="140" y="300" font-family="Plus Jakarta Sans, sans-serif" font-size="15.5" font-weight="700" fill="#4B574F">Fokus Biaya (Cost Focus)</text>
+              <rect x="488" y="280" width="112" height="24" rx="12" fill="#FFFFFF"/>
+              <text x="544" y="296" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#4B574F">NON-UTAMA</text>
+              <text x="140" y="332" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" fill="#4B574F">Tidak berfokus pada ceruk sempit karena volume ekspor</text>
+              <text x="140" y="352" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" fill="#4B574F">mencakup ratusan mitra di &gt; 60 negara.</text>
+
+              <!-- Quadrant 4 (Bottom-Right): Fokus Diferensiasi -->
+              <rect x="634" y="268" width="506" height="106" rx="14" fill="#FAF6EE"/>
+              <text x="658" y="300" font-family="Plus Jakarta Sans, sans-serif" font-size="15.5" font-weight="700" fill="#4B574F">Fokus Diferensiasi (Differentiation Focus)</text>
+              <rect x="1008" y="280" width="112" height="24" rx="12" fill="#FFFFFF"/>
+              <text x="1064" y="296" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#4B574F">NON-UTAMA</text>
+              <text x="658" y="332" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" fill="#4B574F">Varian &amp; private label disesuaikan untuk segmen global luas,</text>
+              <text x="658" y="352" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" fill="#4B574F">bukan pasar tunggal berskala kecil.</text>
+            </svg>
+          </div>
+
+          <div class="strategy-takeaway">
+            <div class="strategy-takeaway-item"><strong>Implikasi ke Operations:</strong> Efisiensi biaya menuntut keakuratan stok &amp; rencana pengadaan (<span class="code-badge">M-01</span>&ndash;<span class="code-badge">M-03</span>).</div>
+            <div class="strategy-takeaway-sep" aria-hidden="true"></div>
+            <div class="strategy-takeaway-item"><strong>Implikasi ke Mutu:</strong> Diferensiasi BRCGS A+ bergantung pada kecepatan respon QC masuk (<span class="code-badge">M-04</span>, <span class="code-badge">M-05</span>).</div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">08 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 09: POIN 3 PEMETAAN 5 MASALAH ==================== -->
+      <section class="slide" data-slide="9" data-kicker="Poin 3 &bull; Pemetaan Masalah" data-title="Pemetaan 5 Masalah Inventory &amp; Purchase">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 3 &bull; DOKUMEN 02 (IDENTIFIKASI MASALAH OPERATIONS)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Lima Masalah Utama Teridentifikasi pada Sub-modul Inventory dan Purchase</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="problem-layout">
+            <div class="priority-bands">
+              <div class="priority-band priority-band--urgent">
+                <div class="priority-band-text">
+                  <h4>Important &amp; Urgent (Prioritas Kritis)</h4>
+                  <p>Berdampak langsung pada kelancaran produksi &amp; keakuratan stok harian.</p>
+                </div>
+                <div class="priority-codes">
+                  <span class="pill-urgent">M-01</span>
+                  <span class="pill-urgent">M-02</span>
+                  <span class="pill-urgent">M-05</span>
+                </div>
+              </div>
+              <div class="priority-band priority-band--important">
+                <div class="priority-band-text">
+                  <h4>Important (Not Urgent)</h4>
+                  <p>Menghambat sinkronisasi rencana pembelian &amp; info panen kebun.</p>
+                </div>
+                <div class="priority-codes">
+                  <span class="pill-important">M-03</span>
+                  <span class="pill-important">M-04</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="editorial-table-wrap">
+              <table class="problem-table">
+                <thead>
+                  <tr>
+                    <th style="width: 86px;">ID</th>
+                    <th style="width: 112px;">Sub-modul</th>
+                    <th style="width: 335px;">Masalah Utama</th>
+                    <th>Dampak Operasional</th>
+                    <th style="width: 195px;">Prioritas</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="code-badge">M-01</span></td>
+                    <td><strong>Inventory</strong></td>
+                    <td>Stok fisik gudang tidak selalu sama dengan stok sistem</td>
+                    <td>Perencanaan produksi/beli meleset; stok opname makan waktu</td>
+                    <td><span class="pill-urgent">Important &amp; Urgent</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="code-badge">M-02</span></td>
+                    <td><strong>Purchase</strong></td>
+                    <td>Status &amp; jadwal kedatangan bahan impor (<em>tinplate</em>, <em>lead time</em> &plusmn;3 bln) sulit dipantau</td>
+                    <td>Risiko kekurangan kemasan &amp; biaya simpan <em>safety stock</em> naik</td>
+                    <td><span class="pill-urgent">Important &amp; Urgent</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="code-badge">M-05</span></td>
+                    <td><strong>Inventory</strong></td>
+                    <td>Hasil QC bahan masuk &amp; ratusan transaksi/hari belum <em>real-time</em> ke stok</td>
+                    <td>Keputusan supervisor lambat; beban input petugas tinggi</td>
+                    <td><span class="pill-urgent">Important &amp; Urgent</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="code-badge">M-03</span></td>
+                    <td><strong>Purchase</strong></td>
+                    <td>Jumlah pembelian sulit direncanakan tepat saat permintaan &amp; pasokan berubah</td>
+                    <td>Risiko stok berlebih/kurang; rencana beli sering direvisi</td>
+                    <td><span class="pill-important">Important (Not Urgent)</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="code-badge">M-04</span></td>
+                    <td><strong>Inventory</strong></td>
+                    <td>Info perubahan dari kebun (kematangan, ukuran, panen) terlambat ke pabrik</td>
+                    <td>Penyesuaian lini produksi &amp; penerimaan harian tertunda</td>
+                    <td><span class="pill-important">Important (Not Urgent)</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">09 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 10: POIN 3 FISHBONE URGENT (M-01, M-02, M-05) ==================== -->
+      <section class="slide slide--fishbone" data-slide="10" data-kicker="Poin 3 &bull; Fishbone Urgent" data-title="Fishbone Masalah Kritis: M-01, M-02, M-05">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 3 &bull; DOKUMEN 02 (ANALISIS AKAR MASALAH &mdash; URGENT)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Akar Masalah Kritis Berpusat pada Pencatatan Manual dan Sistem yang Terputus</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="fishbone-shell">
+            <div class="tab-bar" role="tablist" aria-label="Pilih Diagram Fishbone Masalah Kritis">
+              <div class="tab-buttons">
+                <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="m01">M-01 &bull; Selisih Stok (Inventory)</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="m02">M-02 &bull; Impor Tinplate (Purchase)</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="m05">M-05 &bull; QC Real-Time (Inventory)</button>
+              </div>
+              <span class="tab-hint">Klik tab untuk ganti diagram &bull; Semua tercetak di PDF</span>
+            </div>
+
+            <div class="fishbone-panels">
+              <!-- TAB 1: M-01 -->
+              <div class="fishbone-panel is-active" id="panel-m01" role="tabpanel">
+                <div class="fishbone-print-header">
+                  <div class="header-top">
+                    <span class="kicker">POIN 3 &bull; DOKUMEN 02 (FISHBONE URGENT 1/3)</span>
+                    <div class="slide-logos" aria-label="Logo Institusi">
+                      <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+                    </div>
+                  </div>
+                  <h2 class="slide-title">M-01 (Inventory): Selisih Stok Fisik Gudang vs Stok Sistem</h2>
+                </div>
+
+                <div class="root-cause-bar">
+                  <strong>Akar Masalah M-01:</strong> Pencatatan stok manual di banyak titik dan belum berbasis pemindaian barcode; selisih baru terdeteksi saat stok opname berkala.
+                </div>
+
+                <div class="fishbone-svg-wrap">
+                  <svg viewBox="0 0 1160 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Fishbone M-01 Selisih Stok Fisik vs Sistem">
+                    <defs>
+                      <marker id="fbArrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                        <path d="M 0 1 L 9 5 L 0 9 z" fill="#161E19"/>
+                      </marker>
+                    </defs>
+
+                    <line x1="28" y1="195" x2="872" y2="195" stroke="#161E19" stroke-width="2.5" marker-end="url(#fbArrow1)"/>
+
+                    <rect x="884" y="130" width="262" height="130" rx="14" fill="#F9E8E5" stroke="#A63A2B" stroke-width="2"/>
+                    <rect x="900" y="142" width="64" height="22" rx="11" fill="#A63A2B"/>
+                    <text x="932" y="157" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">M-01</text>
+                    <text x="974" y="157" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#A63A2B">INVENTORY</text>
+                    <text x="900" y="184" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">Stok fisik gudang</text>
+                    <text x="900" y="204" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">tidak selalu sama</text>
+                    <text x="900" y="224" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">dengan stok sistem</text>
+
+                    <!-- TOP 1: PROSES -->
+                    <line x1="244" y1="36" x2="286" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="64" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="126" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">PROSES</text>
+                    <line x1="196" y1="84" x2="257" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Rekonsiliasi lewat</text>
+                    <text x="188" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">opname berkala</text>
+                    <line x1="210" y1="142" x2="272" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="146" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Catat di banyak titik</text>
+
+                    <!-- TOP 2: TEKNOLOGI -->
+                    <line x1="530" y1="36" x2="572" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="350" y="10" width="128" height="26" rx="13" fill="#113220"/>
+                    <text x="414" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">TEKNOLOGI</text>
+                    <line x1="482" y1="84" x2="543" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Belum ada scan</text>
+                    <text x="474" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">barcode gudang</text>
+                    <line x1="496" y1="142" x2="558" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="146" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Update belum real-time</text>
+
+                    <!-- TOP 3: MANUSIA -->
+                    <line x1="816" y1="36" x2="858" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="636" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="698" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">MANUSIA</text>
+                    <line x1="768" y1="84" x2="829" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Input manual oleh</text>
+                    <text x="760" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">banyak petugas</text>
+                    <line x1="782" y1="142" x2="844" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="137" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Selisih baru tahu</text>
+                    <text x="774" y="154" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">saat stok opname</text>
+
+                    <!-- BOTTOM 1: DATA -->
+                    <line x1="244" y1="354" x2="286" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="64" y="354" width="124" height="26" rx="13" fill="#C2831D"/>
+                    <text x="126" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">DATA</text>
+                    <line x1="210" y1="248" x2="272" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Satuan/kode barang</text>
+                    <text x="202" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">beda antar bagian</text>
+                    <line x1="196" y1="306" x2="257" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Volume transaksi</text>
+                    <text x="188" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">harian besar</text>
+
+                    <!-- BOTTOM 2: MATERIAL -->
+                    <line x1="530" y1="354" x2="572" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="350" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="414" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">MATERIAL</text>
+                    <line x1="496" y1="248" x2="558" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="252" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Barang beragam</text>
+                    <line x1="482" y1="306" x2="543" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Simpan di beberapa</text>
+                    <text x="474" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">gudang terpisah</text>
+
+                    <!-- BOTTOM 3: LINGKUNGAN -->
+                    <line x1="816" y1="354" x2="858" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="636" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="700" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">LINGKUNGAN</text>
+                    <line x1="782" y1="248" x2="844" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pergerakan barang</text>
+                    <text x="774" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">padat saat panen</text>
+                    <line x1="768" y1="306" x2="829" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pemakaian bahan</text>
+                    <text x="760" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">ikut kondisi buah</text>
+                  </svg>
+                </div>
+
+                <div class="fishbone-print-footer">
+                  <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+                  <span>10a / 12 &bull; Fishbone M-01</span>
+                </div>
+              </div>
+
+              <!-- TAB 2: M-02 -->
+              <div class="fishbone-panel" id="panel-m02" role="tabpanel">
+                <div class="fishbone-print-header">
+                  <div class="header-top">
+                    <span class="kicker">POIN 3 &bull; DOKUMEN 02 (FISHBONE URGENT 2/3)</span>
+                    <div class="slide-logos" aria-label="Logo Institusi">
+                      <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+                    </div>
+                  </div>
+                  <h2 class="slide-title">M-02 (Purchase): Pemantauan Status &amp; Kedatangan Bahan Impor Tinplate</h2>
+                </div>
+
+                <div class="root-cause-bar">
+                  <strong>Akar Masalah M-02:</strong> Status PO dan pengiriman tidak terlihat di satu tempat; peringatan stok minimum belum terhubung ke PO dan rencana produksi.
+                </div>
+
+                <div class="fishbone-svg-wrap">
+                  <svg viewBox="0 0 1160 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Fishbone M-02 Pemantauan Impor Tinplate">
+                    <defs>
+                      <marker id="fbArrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                        <path d="M 0 1 L 9 5 L 0 9 z" fill="#161E19"/>
+                      </marker>
+                    </defs>
+
+                    <line x1="28" y1="195" x2="872" y2="195" stroke="#161E19" stroke-width="2.5" marker-end="url(#fbArrow2)"/>
+
+                    <rect x="884" y="124" width="262" height="142" rx="14" fill="#F9E8E5" stroke="#A63A2B" stroke-width="2"/>
+                    <rect x="900" y="136" width="64" height="22" rx="11" fill="#A63A2B"/>
+                    <text x="932" y="151" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">M-02</text>
+                    <text x="974" y="151" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#A63A2B">PURCHASE</text>
+                    <text x="900" y="178" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">Status &amp; jadwal datang</text>
+                    <text x="900" y="198" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">bahan impor tinplate</text>
+                    <text x="900" y="218" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">(lead time &plusmn;3 bln)</text>
+                    <text x="900" y="238" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">sulit dipantau</text>
+
+                    <!-- TOP 1: PROSES -->
+                    <line x1="244" y1="36" x2="286" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="64" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="126" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">PROSES</text>
+                    <line x1="196" y1="84" x2="257" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Status PO tidak</text>
+                    <text x="188" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">dipantau terpusat</text>
+                    <line x1="210" y1="142" x2="272" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="146" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pesan harus jauh hari</text>
+
+                    <!-- TOP 2: TEKNOLOGI -->
+                    <line x1="530" y1="36" x2="572" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="350" y="10" width="128" height="26" rx="13" fill="#113220"/>
+                    <text x="414" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">TEKNOLOGI</text>
+                    <line x1="482" y1="84" x2="543" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Alert stok min belum</text>
+                    <text x="474" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">terhubung ke PO</text>
+                    <line x1="496" y1="142" x2="558" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="137" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Tidak ada tracking</text>
+                    <text x="488" y="154" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">pengiriman terpadu</text>
+
+                    <!-- TOP 3: MANUSIA -->
+                    <line x1="816" y1="36" x2="858" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="636" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="698" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">MANUSIA</text>
+                    <line x1="768" y1="84" x2="829" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Konfirmasi manual</text>
+                    <text x="760" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">antar tim internal</text>
+                    <line x1="782" y1="142" x2="844" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="137" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Komunikasi supplier</text>
+                    <text x="774" y="154" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">lewat banyak jalur</text>
+
+                    <!-- BOTTOM 1: DATA -->
+                    <line x1="244" y1="354" x2="286" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="64" y="354" width="124" height="26" rx="13" fill="#C2831D"/>
+                    <text x="126" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">DATA</text>
+                    <line x1="210" y1="248" x2="272" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="252" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Data supplier tersebar</text>
+                    <line x1="196" y1="306" x2="257" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Jadwal datang belum</text>
+                    <text x="188" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">padu ke rencana produksi</text>
+
+                    <!-- BOTTOM 2: MATERIAL -->
+                    <line x1="530" y1="354" x2="572" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="350" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="414" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">MATERIAL</text>
+                    <line x1="496" y1="248" x2="558" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Tinplate impor</text>
+                    <text x="488" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">(lead time &plusmn;3 bln)</text>
+                    <line x1="482" y1="306" x2="543" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="310" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Pilihan supplier terbatas</text>
+
+                    <!-- BOTTOM 3: LINGKUNGAN -->
+                    <line x1="816" y1="354" x2="858" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="636" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="700" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">LINGKUNGAN</text>
+                    <line x1="782" y1="248" x2="844" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Jadwal kapal &amp;</text>
+                    <text x="774" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">pelabuhan berubah</text>
+                    <line x1="768" y1="306" x2="829" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="310" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Kondisi geopolitik</text>
+                  </svg>
+                </div>
+
+                <div class="fishbone-print-footer">
+                  <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+                  <span>10b / 12 &bull; Fishbone M-02</span>
+                </div>
+              </div>
+
+              <!-- TAB 3: M-05 -->
+              <div class="fishbone-panel" id="panel-m05" role="tabpanel">
+                <div class="fishbone-print-header">
+                  <div class="header-top">
+                    <span class="kicker">POIN 3 &bull; DOKUMEN 02 (FISHBONE URGENT 3/3)</span>
+                    <div class="slide-logos" aria-label="Logo Institusi">
+                      <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+                      <span class="slide-logo-sep" aria-hidden="true"></span>
+                      <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+                    </div>
+                  </div>
+                  <h2 class="slide-title">M-05 (Inventory): Hasil QC Bahan Masuk &amp; Transaksi Harian Belum Real-Time</h2>
+                </div>
+
+                <div class="root-cause-bar">
+                  <strong>Akar Masalah M-05:</strong> Analisis mutu tiap &plusmn;1 jam diinput manual secara berkala, belum tampil langsung di dasbor dan belum terhubung ke status stok.
+                </div>
+
+                <div class="fishbone-svg-wrap">
+                  <svg viewBox="0 0 1160 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Fishbone M-05 Hasil QC Belum Real-Time">
+                    <defs>
+                      <marker id="fbArrow5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                        <path d="M 0 1 L 9 5 L 0 9 z" fill="#161E19"/>
+                      </marker>
+                    </defs>
+
+                    <line x1="28" y1="195" x2="872" y2="195" stroke="#161E19" stroke-width="2.5" marker-end="url(#fbArrow5)"/>
+
+                    <rect x="884" y="124" width="262" height="142" rx="14" fill="#F9E8E5" stroke="#A63A2B" stroke-width="2"/>
+                    <rect x="900" y="136" width="64" height="22" rx="11" fill="#A63A2B"/>
+                    <text x="932" y="151" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">M-05</text>
+                    <text x="974" y="151" font-family="JetBrains Mono, monospace" font-size="11.5" fill="#A63A2B">INVENTORY</text>
+                    <text x="900" y="178" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">Hasil QC bahan masuk</text>
+                    <text x="900" y="198" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">&amp; transaksi banyak</text>
+                    <text x="900" y="218" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">belum real-time</text>
+                    <text x="900" y="238" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#161E19">terhubung ke stok</text>
+
+                    <!-- TOP 1: PROSES -->
+                    <line x1="244" y1="36" x2="286" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="64" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="126" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">PROSES</text>
+                    <line x1="196" y1="84" x2="257" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Barang tunggu hasil</text>
+                    <text x="188" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">sebelum masuk stok</text>
+                    <line x1="210" y1="142" x2="272" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="146" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Analisis tiap &plusmn;1 jam</text>
+
+                    <!-- TOP 2: TEKNOLOGI -->
+                    <line x1="530" y1="36" x2="572" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="350" y="10" width="128" height="26" rx="13" fill="#113220"/>
+                    <text x="414" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">TEKNOLOGI</text>
+                    <line x1="482" y1="84" x2="543" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Otomasi pabrik masih</text>
+                    <text x="474" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">dalam pengembangan</text>
+                    <line x1="496" y1="142" x2="558" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="137" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Hasil belum tampil</text>
+                    <text x="488" y="154" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">langsung di dasbor</text>
+
+                    <!-- TOP 3: MANUSIA -->
+                    <line x1="816" y1="36" x2="858" y2="195" stroke="#1B4D2E" stroke-width="2"/>
+                    <rect x="636" y="10" width="124" height="26" rx="13" fill="#113220"/>
+                    <text x="698" y="27" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FAF6EE">MANUSIA</text>
+                    <line x1="768" y1="84" x2="829" y2="84" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="79" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Supervisor tunggu</text>
+                    <text x="760" y="96" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">laporan berkala</text>
+                    <line x1="782" y1="142" x2="844" y2="142" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="146" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Beban input tinggi</text>
+
+                    <!-- BOTTOM 1: DATA -->
+                    <line x1="244" y1="354" x2="286" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="64" y="354" width="124" height="26" rx="13" fill="#C2831D"/>
+                    <text x="126" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">DATA</text>
+                    <line x1="210" y1="248" x2="272" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="202" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Format data beda</text>
+                    <text x="202" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">antar titik QC</text>
+                    <line x1="196" y1="306" x2="257" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="188" y="310" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Ratusan data per hari</text>
+
+                    <!-- BOTTOM 2: MATERIAL -->
+                    <line x1="530" y1="354" x2="572" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="350" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="414" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">MATERIAL</text>
+                    <line x1="496" y1="248" x2="558" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="488" y="252" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Mutu buah bervariasi</text>
+                    <line x1="482" y1="306" x2="543" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="474" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Banyak jenis barang</text>
+                    <text x="474" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">harus diperiksa</text>
+
+                    <!-- BOTTOM 3: LINGKUNGAN -->
+                    <line x1="816" y1="354" x2="858" y2="195" stroke="#C2831D" stroke-width="2"/>
+                    <rect x="636" y="354" width="128" height="26" rx="13" fill="#C2831D"/>
+                    <text x="700" y="371" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#FFFFFF">LINGKUNGAN</text>
+                    <line x1="782" y1="248" x2="844" y2="248" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="774" y="243" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Batas mutu ketat</text>
+                    <text x="774" y="260" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">dari customer global</text>
+                    <line x1="768" y1="306" x2="829" y2="306" stroke="#4B574F" stroke-width="1.5"/>
+                    <text x="760" y="301" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">Beban inspeksi tinggi</text>
+                    <text x="760" y="318" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#161E19">saat puncak panen</text>
+                  </svg>
+                </div>
+
+                <div class="fishbone-print-footer">
+                  <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+                  <span>10c / 12 &bull; Fishbone M-05</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">10 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 11: POIN 3 FISHBONE M-03 & M-04 ==================== -->
+      <section class="slide" data-slide="11" data-kicker="Poin 3 &bull; Fishbone Penting" data-title="Fishbone Masalah Terkait: M-03 &amp; M-04">
+        <header class="slide-header">
+          <div class="header-top">
+            <span class="kicker">POIN 3 &bull; DOKUMEN 02 (ANALISIS AKAR MASALAH &mdash; IMPORTANT)</span>
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+          <h2 class="slide-title">Koordinasi Manual dan Keterpisahan Data Kebun&ndash;Pabrik Menghambat Perencanaan</h2>
+        </header>
+
+        <div class="slide-body">
+          <div class="dual-editorial">
+            <!-- M-03 -->
+            <div class="fb-col">
+              <div class="fb-col-head">
+                <h3>M-03 &bull; Jumlah Pembelian Sulit Direncanakan</h3>
+                <span class="pill-important">Purchase</span>
+              </div>
+
+              <svg class="mini-fb-svg" viewBox="0 0 520 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mini Fishbone M-03">
+                <line x1="18" y1="60" x2="365" y2="60" stroke="#161E19" stroke-width="2"/>
+                <polygon points="365,55 375,60 365,65" fill="#161E19"/>
+                <rect x="378" y="34" width="130" height="52" rx="10" fill="#F7ECDA" stroke="#C2831D" stroke-width="1.5"/>
+                <text x="443" y="55" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#8F5B09">M-03</text>
+                <text x="443" y="72" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#161E19">Rencana Beli Meleset</text>
+                <line x1="85" y1="18" x2="105" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="85" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">PROSES</text>
+                <line x1="195" y1="18" x2="215" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="195" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">TEKNOLOGI</text>
+                <line x1="305" y1="18" x2="325" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="305" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">MANUSIA</text>
+                <line x1="85" y1="102" x2="105" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="85" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">DATA</text>
+                <line x1="195" y1="102" x2="215" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="195" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">MATERIAL</text>
+                <line x1="305" y1="102" x2="325" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="305" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">LINGKUNGAN</text>
+              </svg>
+
+              <div class="mini-root">
+                <strong>Akar Masalah:</strong> Hitung kebutuhan bahan lewat koordinasi manual (PPIC, Forecasting, Produksi), belum otomatis dari rencana, stok, dan <em>lead time</em>.
+              </div>
+
+              <div class="factor-list">
+                <div class="factor-row"><strong>Proses</strong>Revisi rencana butuh koordinasi banyak tim</div>
+                <div class="factor-row"><strong>Teknologi</strong>S/4HANA masih dikembangkan; hitung kebutuhan belum otomatis penuh</div>
+                <div class="factor-row"><strong>Manusia</strong>Perkiraan bergantung pengalaman perencana</div>
+                <div class="factor-row"><strong>Data</strong>Data pasokan buah &amp; permintaan customer fluktuatif</div>
+                <div class="factor-row"><strong>Material</strong>Pemakaian bahan beda tiap varian; butuh <em>safety stock</em> impor</div>
+                <div class="factor-row"><strong>Lingkungan</strong>Cuaca/musim &amp; fluktuasi pasar global</div>
+              </div>
+            </div>
+
+            <div class="dual-sep" aria-hidden="true"></div>
+
+            <!-- M-04 -->
+            <div class="fb-col">
+              <div class="fb-col-head">
+                <h3>M-04 &bull; Info Kebun Terlambat ke Pabrik</h3>
+                <span class="pill-important">Inventory</span>
+              </div>
+
+              <svg class="mini-fb-svg" viewBox="0 0 520 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mini Fishbone M-04">
+                <line x1="18" y1="60" x2="365" y2="60" stroke="#161E19" stroke-width="2"/>
+                <polygon points="365,55 375,60 365,65" fill="#161E19"/>
+                <rect x="378" y="34" width="130" height="52" rx="10" fill="#F7ECDA" stroke="#C2831D" stroke-width="1.5"/>
+                <text x="443" y="55" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="500" fill="#8F5B09">M-04</text>
+                <text x="443" y="72" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#161E19">Info Kebun Terlambat</text>
+                <line x1="85" y1="18" x2="105" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="85" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">PROSES</text>
+                <line x1="195" y1="18" x2="215" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="195" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">TEKNOLOGI</text>
+                <line x1="305" y1="18" x2="325" y2="60" stroke="#1B4D2E" stroke-width="1.6"/>
+                <text x="305" y="13" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1B4D2E">MANUSIA</text>
+                <line x1="85" y1="102" x2="105" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="85" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">DATA</text>
+                <line x1="195" y1="102" x2="215" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="195" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">MATERIAL</text>
+                <line x1="305" y1="102" x2="325" y2="60" stroke="#C2831D" stroke-width="1.6"/>
+                <text x="305" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#8F5B09">LINGKUNGAN</text>
+              </svg>
+
+              <div class="mini-root">
+                <strong>Akar Masalah:</strong> Data kebun (termasuk drone) dan pabrik berada di sistem terpisah serta dilaporkan manual secara berkala.
+              </div>
+
+              <div class="factor-list">
+                <div class="factor-row"><strong>Proses</strong>Jadwal panen &amp; penerimaan belum terpadu; info dikirim berkala</div>
+                <div class="factor-row"><strong>Teknologi</strong>Data drone belum masuk perencanaan; sistem kebun&ndash;pabrik terpisah</div>
+                <div class="factor-row"><strong>Manusia</strong>Pelaporan manual &amp; koordinasi lintas divisi Plantation&ndash;Factory</div>
+                <div class="factor-row"><strong>Data</strong>Belum ada ringkasan harian terpusat; data kematangan belum terstandar</div>
+                <div class="factor-row"><strong>Material</strong>Ukuran buah beragam; buah segar cepat turun mutunya</div>
+                <div class="factor-row"><strong>Lingkungan</strong>Wilayah kebun luas (~34.000 ha); cuaca ubah kematangan buah</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="footer-left">IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+          <span class="footer-right">11 / 12</span>
+        </footer>
+      </section>
+
+      <!-- ==================== SLIDE 12: PENUTUP (FULL-BLEED SPLIT ROADMAP) ==================== -->
+      <section class="slide slide--closing" data-slide="12" data-kicker="Status Progres" data-title="Rangkuman Minggu 14 &amp; Target Minggu 15">
+        <div class="closing-left">
+          <span class="kicker">STATUS PROGRES MINGGU 13&ndash;14</span>
+
+          <div class="closing-main">
+            <span class="pill-done" style="align-self: flex-start;">SELESAI DIKERJAKAN</span>
+            <h2 class="closing-heading">Fondasi Analisis &amp; Identifikasi Masalah Tuntas</h2>
+
+            <div class="milestone-track">
+              <div class="milestone-item">
+                <span class="milestone-dot" aria-hidden="true"></span>
+                <div><strong>Wawancara &amp; TOR (<span class="code-badge">TOR/KRD-G05</span>):</strong> Wawancara Google Meet (26/11/2026) bersama Kabag QC Processing dan penandatanganan TOR (28/11/2026).</div>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-dot" aria-hidden="true"></span>
+                <div><strong>Dokumen 01 (<span class="code-badge">SI-01/KRD-G05</span>):</strong> Profil perusahaan, struktur organisasi manufaktur, model bisnis, dan 3 proses bisnis (<span class="code-badge">PB-01</span> s.d. <span class="code-badge">PB-03</span>).</div>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-dot" aria-hidden="true"></span>
+                <div><strong>Dokumen 02 (<span class="code-badge">SI-02/KRD-G05</span>):</strong> Tiga kerangka kerja Porter &amp; identifikasi 5 masalah + analisis Fishbone (<em>Inventory</em> &amp; <em>Purchase</em>).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="closing-foot">
+            <span>IF3152 Sistem Informasi &bull; KRD-G05 &bull; PT GGP</span>
+            <span>Prodi Teknik Informatika ITERA</span>
+          </div>
+        </div>
+
+        <div class="closing-right">
+          <svg class="cover-deco" viewBox="0 0 640 720" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="560" cy="600" r="220" stroke="#E5A93B" stroke-opacity="0.1" stroke-width="1.5"/>
+            <circle cx="560" cy="600" r="150" stroke="#E5A93B" stroke-opacity="0.08" stroke-width="1"/>
+          </svg>
+
+          <div class="closing-right-top">
+            <div class="slide-logos" aria-label="Logo Institusi">
+              <img src="assets/logo-itera.png" alt="Logo ITERA" class="slide-logo slide-logo--itera">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-if-itera.png" alt="Logo Teknik Informatika ITERA" class="slide-logo slide-logo--if">
+              <span class="slide-logo-sep" aria-hidden="true"></span>
+              <img src="assets/logo-diktisaintek.png" alt="Logo Diktisaintek Berdampak" class="slide-logo slide-logo--dikti">
+            </div>
+          </div>
+
+          <div class="closing-main">
+            <span class="pill-important" style="align-self: flex-start; background-color: #E5A93B; color: #113220;">MINGGU 15 &bull; BERIKUTNYA</span>
+            <h2 class="closing-heading">Fokus Tahap Pemodelan BPMN &amp; Rancangan Solusi</h2>
+
+            <div class="milestone-track">
+              <div class="milestone-item">
+                <span class="milestone-dot" aria-hidden="true"></span>
+                <div><strong>Poin 4 &mdash; Pemodelan Proses Bisnis:</strong> Pemodelan BPMN menggunakan <strong>Camunda</strong> untuk seluruh proses inti <span class="code-badge">PB-01</span>, <span class="code-badge">PB-02</span>, dan <span class="code-badge">PB-03</span>.</div>
+              </div>
+              <div class="milestone-item">
+                <span class="milestone-dot" aria-hidden="true"></span>
+                <div><strong>Poin 5 &mdash; Kebutuhan, Rancangan &amp; Solusi:</strong> Penyusunan Analisis Kebutuhan Sistem (Dokumen 04), Rancangan Sistem (Dokumen 05), Usulan Solusi <em>cost-benefit</em> (Dokumen 03), serta prototipe <strong>Odoo</strong> modul <em>Inventory</em> &amp; <em>Purchase</em>.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="closing-foot">
+            <span>Target: Minggu 15</span>
+            <span class="footer-right">12 / 12</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Minimalist Control Bar (auto-hidden in fullscreen & print) -->
+  <nav class="control-bar" aria-label="Kontrol Navigasi Presentasi">
+    <button type="button" class="ctrl-btn" id="btnPrev" title="Slide Sebelumnya (Panah Kiri)">&larr;</button>
+    <span class="ctrl-counter" id="slideCounter">01 / 12</span>
+    <button type="button" class="ctrl-btn" id="btnNext" title="Slide Berikutnya (Panah Kanan / Spasi)">&rarr;</button>
+    <span class="ctrl-sep" aria-hidden="true"></span>
+    <button type="button" class="ctrl-btn" id="btnGrid" title="Tampilkan Semua Slide (Tombol G)">Grid (G)</button>
+    <button type="button" class="ctrl-btn" id="btnFullscreen" title="Layar Penuh (Tombol F)">Fullscreen (F)</button>
+    <button type="button" class="ctrl-btn ctrl-btn--primary" id="btnPdf" title="Cetak atau Simpan sebagai PDF">Unduh PDF</button>
+  </nav>
+
+  <!-- Grid Overview Modal -->
+  <div class="overview-overlay" id="overviewOverlay" role="dialog" aria-modal="true" aria-label="Daftar Semua Slide">
+    <div class="overview-header">
+      <div>
+        <h2>Daftar Slide Presentasi (Minggu 14)</h2>
+        <p>Klik slide untuk lompat &bull; Tekan Esc atau G untuk menutup</p>
+      </div>
+      <button type="button" class="overview-close" id="btnCloseOverview">Tutup (Esc)</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
